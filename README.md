@@ -61,7 +61,7 @@ A fluid, no-login AI workspace that runs in your browser, built as a single HTML
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/vela-ai.git
+git clone https://github.com/dvyash/vela-ai.git
 cd vela-ai
 python -m http.server 8000
 ```
